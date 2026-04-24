@@ -1,70 +1,87 @@
-# Getting Started with Create React App
+# React – TP5
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📖 Description
+Ce projet est une **application React** intégrant plusieurs concepts avancés :  
+- Gestion de formulaires contrôlés et non contrôlés.  
+- Utilisation du **Context API** pour partager l’état utilisateur.  
+- Exemple de **lifting state up** avec un convertisseur de température.  
+- Affichage d’un **profil utilisateur** avec état de connexion.  
+- Stylisation moderne avec **CSS responsive**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📂 Structure du projet
+```
+tp-react-debutant/
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   ├── UtilisateurContext.js
+│   ├── FormulaireControle.js
+│   ├── FormulaireNonControle.js
+│   ├── TemperatureConvertor.js
+│   ├── TemperatureInput.js
+│   └── Profil.js
+└── public/
+└── index.html
+```
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ⚙️ Fonctionnalités
 
-### `npm test`
+### 📝 Formulaires
+- **Formulaire contrôlé** (`FormulaireControle`) :  
+  - Champs liés à l’état via `useState`.  
+  - Mise à jour en temps réel des valeurs.  
+- **Formulaire non contrôlé** (`FormulaireNonControle`) :  
+  - Utilisation de `useRef` pour accéder directement aux valeurs des inputs.  
+  - Soumission affichant les données via `alert`.  
+- **Bouton toggle** pour basculer entre les deux modes.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🌡️ Convertisseur de température
+- Composant `TemperatureConvertor` :  
+  - Saisie en Celsius via `TemperatureInput`.  
+  - Conversion automatique en Fahrenheit.  
+  - Affichage conditionnel si aucune valeur n’est saisie.
 
-### `npm run build`
+### 👤 Profil utilisateur
+- Contexte `UtilisateurContext` :  
+  - Stocke les informations de l’utilisateur (`nom`, `connecte`).  
+  - Permet de partager ces données entre composants.  
+- Composant `Profil` affichant l’état de connexion et le nom.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🎨 Interface
+- Conteneur central avec **App.css**.  
+- Styles modernes : ombres, arrondis, responsive.  
+- Boutons interactifs avec hover.  
+- Sections bien séparées avec titres stylisés.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🖥️ Exemple d’exécution
 
-### `npm run eject`
+### Interface
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+https://github.com/user-attachments/assets/e3abb960-86af-4922-9d25-d035ee4515c7
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 💡 Concepts pratiqués
+- Formulaires contrôlés et non contrôlés.  
+- Utilisation de **useState**, **useRef**, et **useContext**.  
+- Lifting state up pour partager des données entre composants.  
+- Stylisation responsive avec CSS.  
+- Architecture modulaire et claire.  
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🧑‍💻 Auteur
+👤 **MAJJATI MOHAMED TAHA**  
+⚛️ Développement React  
+🎓 Instructor : **Mr. LACHGAR**  
+📅 24 Avril 2026
