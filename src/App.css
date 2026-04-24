@@ -1,38 +1,115 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef4fa;
+  color: #0f172a;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 40px;
+}
+
+#root {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 35px;
+  color: #1e3a8a;
+}
+
+h2 {
+  font-size: 26px;
+  margin: 28px 0 16px;
+  color: #0f172a;
+}
+
+form,
+section,
+div {
+  margin-bottom: 18px;
+}
+
+input {
+  width: 230px;
+  height: 44px;
+  padding: 0 14px;
+  margin-right: 10px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+button {
+  height: 44px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
   color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+p {
+  font-size: 18px;
+  margin-top: 12px;
+  color: #334155;
+}
+
+/* cartes autour des parties */
+h2 + form,
+h2 + input,
+h2 + p {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* bouton déconnexion */
+p + button {
+  background: #ef4444;
+}
+
+p + button:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 20px;
   }
-  to {
-    transform: rotate(360deg);
+
+  input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 32px;
   }
 }
